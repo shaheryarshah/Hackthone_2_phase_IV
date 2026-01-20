@@ -5,8 +5,7 @@ import './globals.css';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title: 'Todo App',
-  titleTemplate: '%s | Todo App',
+  title: 'Todo App | Todo Management',
   description: 'A simple todo management application',
 };
 
